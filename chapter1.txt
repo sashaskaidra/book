@@ -1,0 +1,2 @@
+this is a msg added by echo
+hello / just a test
